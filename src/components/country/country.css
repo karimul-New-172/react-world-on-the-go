@@ -1,0 +1,14 @@
+.country {
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid lime;
+    border-radius: 10px;
+}
+.responsive-img {
+    max-width: 100%;
+    height: 140px;
+    display: block;
+}
+.country-visited {
+    background: aquamarine;
+}
